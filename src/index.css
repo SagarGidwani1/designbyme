@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@keyframes bounceBar {
+  0%, 100% {
+    transform: scaleY(0.15);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-bounce-bar {
+  animation: bounceBar 1.2s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+/* Luxury Editorial scrollbars styled for Warm Crafted Paper theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F2EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6E1D5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F5F2EB;
+  color: #1A1A1A;
+}
